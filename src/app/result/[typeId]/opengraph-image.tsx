@@ -9,10 +9,6 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const alt = diagnosisTitle;
 
-export function generateImageMetadata() {
-  return [{ id: "default", size, contentType, alt }];
-}
-
 export async function generateStaticParams() {
   return types.map((t) => ({ typeId: t.id }));
 }
